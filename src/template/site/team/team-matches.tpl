@@ -280,7 +280,7 @@
 								<span class="bet-percentage bet2">(3.20)</span>
 							</span>
 							<span>
-								<img class="flag" src="https://game-tournaments.com/media/flags/3.svg" width="16" height="16">
+								<img class="flag" src="../img/dummy/flag3.png" width="16" height="16">
 								<span rel="90638" style="vertical-align: middle;" class="teamname c2">
 									<b>BB</b>
 								</span>
@@ -728,7 +728,7 @@
 								<span class="bet-percentage bet2">(10.00)</span>
 							</span>
 							<span>
-								<img class="flag" src="https://game-tournaments.com/media/flags/3.svg" width="16" height="16">
+								<img class="flag" src="../img/dummy/flag3.png" width="16" height="16">
 								<span rel="98607" style="vertical-align: middle;" class="teamname c2">
 									<b>1w</b>
 								</span>

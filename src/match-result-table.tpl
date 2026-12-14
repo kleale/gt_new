@@ -6,7 +6,7 @@
 	<body>
 		<div id="wrapper">
 			{% include "template/site/headbar.tpl" %}
-			{% include "template/site/backgroundbanner.tpl" %}
+			{# {% include "template/site/backgroundbanner.tpl" %} #}
 			{% include "template/site/sidebar.tpl" %}
 			{# {% include "template/site/match-page.tpl" %} #}
 

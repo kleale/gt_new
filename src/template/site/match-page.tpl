@@ -150,19 +150,19 @@
 							<a href="/en/dota-2/player/DarkLord">DarkLord</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg">
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png">
 							<a href="/en/dota-2/player/depressed-kid">Kiyotaka</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg">
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png">
 							<a href="/en/dota-2/player/alberkaaa">alberkaaa</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg">
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png">
 							<a href="/en/dota-2/player/solo">Solo</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg">
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png">
 							<a href="/en/dota-2/player/sayuw">sayuw</a>
 						</div>
 					</div>
@@ -172,7 +172,7 @@
 							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/14.svg"><a style="vertical-align: middle;" href="/en/dota-2/player/v-tune">V-Tune</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg"><a style="vertical-align: middle;" href="/en/dota-2/player/mannik">mannik</a>,
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png"><a style="vertical-align: middle;" href="/en/dota-2/player/mannik">mannik</a>,
 						</div>
 						<div>
 							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/65.svg"><a style="vertical-align: middle;" href="/en/dota-2/player/dream-kg">Kami</a>,
@@ -181,7 +181,7 @@
 							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/14.svg"><a style="vertical-align: middle;" href="/en/dota-2/player/hduo">Till the end</a>,
 						</div>
 						<div>
-							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="https://game-tournaments.com/media/flags/3.svg"><a style="vertical-align: middle;" href="/en/dota-2/player/janter">JANTER</a>
+							<img style="margin: 0 4px 0 4px;" height="12px" width="12px" src="../img/dummy/flag3.png"><a style="vertical-align: middle;" href="/en/dota-2/player/janter">JANTER</a>
 						</div>
 					</div>
 				</div>

@@ -262,7 +262,7 @@
         <li>
           <a
             href="/dota-2/international-2024/eastern-europe/9-pandas-vs-night-pulse-563778"
-            ><img src="https://game-tournaments.com/media/flags/3.svg" class="flag" /> Русский</a
+            ><img src="../img/dummy/flag3.png" class="flag" /> Русский</a
           >
         </li>
         <li>

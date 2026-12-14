@@ -46,7 +46,7 @@
 					<h3>
 						<a style="display: flex; align-items: center;" class="nickh2" href="/dota-2/player/malr1ne">
 							<span class="sm g">Mid.</span>Malr1ne
-							<img style="width: 20px; height: 20px; margin-left: 5px" src="https://game-tournaments.com/media/flags/3.svg">
+							<img style="width: 20px; height: 20px; margin-left: 5px" src="../img/dummy/flag3.png">
 						</a>
 					</h3>
 					<ul>
